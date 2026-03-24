@@ -42,7 +42,7 @@ function App() {
             <div className="flex justify-between items-center h-16">
               <div className="flex items-center space-x-2">
                 <GraduationCap className="h-8 w-8 text-blue-600 dark:text-blue-400" />
-                <span className="font-bold text-xl">SMJM School</span>
+                <span className="font-bold text-xl">SMJM Schools</span>
               </div>
 
               <div className="hidden md:flex items-center space-x-8">
